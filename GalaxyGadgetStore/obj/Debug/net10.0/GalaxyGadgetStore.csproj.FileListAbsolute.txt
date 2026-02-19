@@ -1,0 +1,14 @@
+C:\Users\DELL\Desktop\PROG_EB\Abstract\GalaxyGadgetStore\bin\Debug\net10.0\GalaxyGadgetStore.exe
+C:\Users\DELL\Desktop\PROG_EB\Abstract\GalaxyGadgetStore\bin\Debug\net10.0\GalaxyGadgetStore.deps.json
+C:\Users\DELL\Desktop\PROG_EB\Abstract\GalaxyGadgetStore\bin\Debug\net10.0\GalaxyGadgetStore.runtimeconfig.json
+C:\Users\DELL\Desktop\PROG_EB\Abstract\GalaxyGadgetStore\bin\Debug\net10.0\GalaxyGadgetStore.dll
+C:\Users\DELL\Desktop\PROG_EB\Abstract\GalaxyGadgetStore\bin\Debug\net10.0\GalaxyGadgetStore.pdb
+C:\Users\DELL\Desktop\PROG_EB\Abstract\GalaxyGadgetStore\obj\Debug\net10.0\GalaxyGadgetStore.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\Desktop\PROG_EB\Abstract\GalaxyGadgetStore\obj\Debug\net10.0\GalaxyGadgetStore.AssemblyInfoInputs.cache
+C:\Users\DELL\Desktop\PROG_EB\Abstract\GalaxyGadgetStore\obj\Debug\net10.0\GalaxyGadgetStore.AssemblyInfo.cs
+C:\Users\DELL\Desktop\PROG_EB\Abstract\GalaxyGadgetStore\obj\Debug\net10.0\GalaxyGadgetStore.csproj.CoreCompileInputs.cache
+C:\Users\DELL\Desktop\PROG_EB\Abstract\GalaxyGadgetStore\obj\Debug\net10.0\GalaxyGadgetStore.dll
+C:\Users\DELL\Desktop\PROG_EB\Abstract\GalaxyGadgetStore\obj\Debug\net10.0\refint\GalaxyGadgetStore.dll
+C:\Users\DELL\Desktop\PROG_EB\Abstract\GalaxyGadgetStore\obj\Debug\net10.0\GalaxyGadgetStore.pdb
+C:\Users\DELL\Desktop\PROG_EB\Abstract\GalaxyGadgetStore\obj\Debug\net10.0\GalaxyGadgetStore.genruntimeconfig.cache
+C:\Users\DELL\Desktop\PROG_EB\Abstract\GalaxyGadgetStore\obj\Debug\net10.0\ref\GalaxyGadgetStore.dll
